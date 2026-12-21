@@ -1,5 +1,5 @@
 
-# 🕹️ Rust Raycasting 3D (Raylib) link: https://u5398446195-cell.github.io/Ray-casting/
+# 🕹️ Rust Raycasting 3D (Raylib) lien: https://u5398446195-cell.github.io/Ray-casting/
 
 Un moteur de raycasting 3D rétro fait maison, écrit entièrement en **Rust** et propulsé par la bibliothèque **Raylib**. Le projet est conçu pour tourner sur desktop et être compilé pour le Web.
 
