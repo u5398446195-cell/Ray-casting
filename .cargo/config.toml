@@ -1,0 +1,7 @@
+
+[env]
+EMCC_CFLAGS = "-O3 -sUSE_GLFW=3 -sASSERTIONS=1 -sWASM=1 -sASYNCIFY -sGL_ENABLE_GET_PROC_ADDRESS=1"
+BINDGEN_EXTRA_CLANG_ARGS = "--sysroot=/Users/tewfikguerbato/emsdk/upstream/emscripten/cache/sysroot"
+
+[target.wasm32-unknown-emscripten]
+rustflags = ["-C", "link-args=-sUSE_GLFW=3 -sASYNCIFY -sALLOW_MEMORY_GROWTH=1"]
